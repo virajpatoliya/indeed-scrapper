@@ -1,0 +1,11 @@
+# Residential Proxy Format
+# One proxy per line
+# Format: http://user:pass@host:port or http://host:port
+# Example:
+# http://user123:pass456@proxy1.example.com:8080
+# http://proxy2.example.com:3128
+# https://user:pass@proxy3.example.com:8080
+
+# If you don't have proxies, leave this file empty or delete it
+# The scraper will work without proxies but may be more likely to get rate limited
+
